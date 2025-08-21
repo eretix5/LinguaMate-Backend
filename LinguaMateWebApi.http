@@ -1,0 +1,6 @@
+@LinguaMateWebApi_HostAddress = http://localhost:5008
+
+GET {{LinguaMateWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
